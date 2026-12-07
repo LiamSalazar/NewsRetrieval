@@ -1,0 +1,20 @@
+{
+  "experiment_id": "FT02",
+  "dev_macro_f1": {
+    "FT01": 0.9127784447112178,
+    "FT02": 0.9160057567187438
+  },
+  "learning_rate": 3e-05,
+  "seed": 0,
+  "refit": "fresh pretrained initialization; 3 epochs on train + dev; no validation split",
+  "checkpoint": "distilbert/distilbert-base-uncased",
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "partition_sha256": "05379367fe6ad61d9412351b50c1a0ba8bb646eec7103a15380527bef7ab9843",
+  "partition_id_sha256": {
+    "train": "fa50ddbf9cb0f238ce6115607fa3cdf15dabd9c937f020cd7373bcc8f0df6c73",
+    "dev": "470b2e43c0a09cba944b0232b223edbba70bfcda40a71753ef0db246cd7b8736",
+    "test": "8dc9f0a37a5de75714893db73c89919524f7ec15316c9b093f100f2956893b92"
+  },
+  "protocol_sha256": "c6aa3bc8a8764be14e4c49c2a5da7d26eaeddb1d8bd034854f8cc0a10e50e8d0",
+  "experiments_sha256": "6a05e6052e277bd3014c6927e09f1bc072d098f33d55814adc737e6a6bf8e3b2"
+}

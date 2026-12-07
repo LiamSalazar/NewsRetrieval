@@ -1,2 +1,2 @@
 artifact	status	approval_scope	note
-qrels.tsv	frozen_delegated_analytical_validation	accepted_for_delegated_analytical_evaluation_not_institutional_human_approval	Referencia ampliada de 303 qrels congelada. Supera 15 positivos en comercio, fútbol y vigilancia para no ocultar documentos relevantes.
+qrels.tsv	frozen_delegated_analytical_validation_updated	accepted_for_delegated_analytical_evaluation_not_institutional_human_approval	Referencia ampliada a 306 positivos; 39 combinaciones nuevas revisadas analíticamente por agente y propagadas a consultas equivalentes; 303 positivos anteriores conservados.

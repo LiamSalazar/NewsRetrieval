@@ -1,0 +1,13 @@
+experiment_id	model	split	gold_label	deportes	finanzas	tecnologia
+EXP_A_046	LogisticRegression	dev	deportes	97	3	0
+EXP_A_046	LogisticRegression	dev	finanzas	2	87	11
+EXP_A_046	LogisticRegression	dev	tecnologia	2	13	85
+FT02	DistilBERT	dev	deportes	98	2	0
+FT02	DistilBERT	dev	finanzas	4	85	11
+FT02	DistilBERT	dev	tecnologia	2	6	92
+EXP_A_046	LogisticRegression	test	deportes	97	1	2
+EXP_A_046	LogisticRegression	test	finanzas	0	82	18
+EXP_A_046	LogisticRegression	test	tecnologia	1	10	89
+FT02	DistilBERT	test	deportes	99	0	1
+FT02	DistilBERT	test	finanzas	0	88	12
+FT02	DistilBERT	test	tecnologia	1	8	91

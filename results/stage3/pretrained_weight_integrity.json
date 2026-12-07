@@ -1,0 +1,16 @@
+{
+  "intfloat/multilingual-e5-small": {
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "file": "model.safetensors",
+    "bytes": 470641600,
+    "sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+    "source": "https://huggingface.co/api/models/intfloat/multilingual-e5-small?blobs=true"
+  },
+  "distilbert/distilbert-base-uncased": {
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "file": "model.safetensors",
+    "bytes": 267954768,
+    "sha256": "5e3f1108e3cb34ee048634875d8482665b65ac713291a7e32396fb18f6ff0063",
+    "source": "https://huggingface.co/api/models/distilbert/distilbert-base-uncased?blobs=true"
+  }
+}

@@ -340,7 +340,7 @@ class EvaluationTests(unittest.TestCase):
         from evaluation import load_benchmark, validate_benchmark
         queries, qrels = load_benchmark()
         self.assertEqual(len(queries), 15)
-        self.assertEqual(sum(len(qrels[q['query_id']]) for q in queries), 303)
+        self.assertEqual(sum(len(qrels[q['query_id']]) for q in queries), 306)
         with warnings.catch_warnings(record=True) as caught:
             warnings.simplefilter('always')
             report = validate_benchmark(queries, qrels)

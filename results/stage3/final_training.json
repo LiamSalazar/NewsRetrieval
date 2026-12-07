@@ -1,0 +1,10 @@
+{
+  "epochs": 3,
+  "optimizer_updates": 321,
+  "train_loss": 0.13011869881740387,
+  "training_seconds": 2743.033692924,
+  "initial_encoder_sha256": "8c1683f5dfc5cda8b76a0d4daf8e0f93c7f22160f078b6bd5dcbd1dca5e622ed",
+  "final_encoder_sha256": "115c2158db29210e25b0e795307b60fc669273d94ea1eae24e54d951c072fc08",
+  "initial_head_sha256": "46166853b0c72e76faba9c936205744d3d163dccd54c0cfd70d06dec68c7b99e",
+  "training_documents": 1700
+}

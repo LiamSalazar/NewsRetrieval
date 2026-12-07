@@ -1,0 +1,121 @@
+{
+  "files_verified": 57,
+  "documents": 2000,
+  "partitions": {
+    "train": 1400,
+    "dev": 300,
+    "test": 300
+  },
+  "benchmark": {
+    "queries": 15,
+    "difficulty_levels": {
+      "1": 5,
+      "2": 5,
+      "3": 5
+    },
+    "relevant_judgments": 303,
+    "relevant_by_query": {
+      "Q01": 28,
+      "Q02": 28,
+      "Q03": 28,
+      "Q04": 14,
+      "Q05": 14,
+      "Q06": 14,
+      "Q07": 20,
+      "Q08": 20,
+      "Q09": 20,
+      "Q10": 14,
+      "Q11": 14,
+      "Q12": 14,
+      "Q13": 25,
+      "Q14": 25,
+      "Q15": 25
+    },
+    "expanded_reference": true,
+    "academic_range_exceeded": {
+      "Q01": 28,
+      "Q02": 28,
+      "Q03": 28,
+      "Q07": 20,
+      "Q08": 20,
+      "Q09": 20,
+      "Q13": 25,
+      "Q14": 25,
+      "Q15": 25
+    }
+  },
+  "lexical": {
+    "precision@10": 0.32,
+    "recall@10": 0.17266666666666666,
+    "f1@10": 0.2195655806182122,
+    "mrr": 0.5762962962962963,
+    "ndcg@10": 0.33488605958832607
+  },
+  "lexical_baseline_by_global_ndcg": "body_1_tfidf",
+  "lexical_configurations": 12,
+  "supervised": {
+    "dev": {
+      "experiment_id": "EXP_A_046",
+      "model": "LogisticRegression",
+      "split": "dev",
+      "accuracy": 0.8966666666666666,
+      "macro_precision": 0.8968243001484614,
+      "macro_recall": 0.8966666666666666,
+      "macro_f1": 0.8965546417572003
+    },
+    "test": {
+      "experiment_id": "EXP_A_046",
+      "model": "LogisticRegression",
+      "split": "test",
+      "accuracy": 0.8933333333333333,
+      "macro_precision": 0.8960100366475879,
+      "macro_recall": 0.8933333333333334,
+      "macro_f1": 0.893737851196264
+    }
+  },
+  "classifier": {
+    "experiment_id": "EXP_A_046",
+    "model": "LogisticRegression",
+    "normalization": "norm_2_stopwords",
+    "representation": "vec_tfidf_1_2",
+    "hyperparameters": "C=5.0, max_iter=2000",
+    "selection_metric": "dev_macro_f1",
+    "test_metrics": {
+      "experiment_id": "test",
+      "model": "LogisticRegression",
+      "split": "test",
+      "accuracy": 0.8933333333333333,
+      "macro_precision": 0.8960100366475879,
+      "macro_recall": 0.8933333333333334,
+      "macro_f1": 0.893737851196264
+    }
+  },
+  "clustering": {
+    "experiment_id": "EXP_B_021",
+    "method": "KMeans",
+    "normalization": "norm_3_lemma",
+    "representation": "vec_tfidf_1_2",
+    "hyperparameters": {
+      "n_clusters": 3,
+      "n_init": 10,
+      "init": "k-means++",
+      "max_iter": 300,
+      "random_state": 0
+    },
+    "selection_metric": "dev_finalist_review_separation_stability_sizes_interpretability",
+    "svd": 50,
+    "post_l2": true,
+    "selection_score": 0.07643935506717955,
+    "selection_rationale": "Dev finalist review: positive separation, reproducible assignments, balanced groups and interpretable representative terms/documents; no category labels or test used.",
+    "term_method": "mean original vector weights among train+dev members",
+    "test_metrics": {
+      "experiment_id": "test",
+      "split": "test",
+      "silhouette_euclidean": 0.0715102253784536,
+      "ari_external": 0.596530270556384,
+      "nmi_external": 0.5801111371604872,
+      "n_clusters_predicted": 3,
+      "silhouette_sample_size": 300
+    }
+  }
+}

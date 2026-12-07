@@ -1,0 +1,128 @@
+[
+  {
+    "file": "data/benchmark_status.tsv",
+    "historical_sha256": "fbb1a8ba9ed3ddeb628ead68419c46ca3a1e23472f7b2a288c82ccb374ea5238",
+    "updated_sha256": "20f57b89719f002dc2bf8b3f705800bb5216eedf8c09b712e4a5b35b310f7646",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "data/pool_human_review.tsv",
+    "historical_sha256": "10253c25c5ba985f52ff204d35b995acf3dc8a3ea333e5ecb31f5e060494a8cd",
+    "updated_sha256": "61284176842e990a0b203e9c6afbd14cc0acd0c949a65f921b8368fad3d051c5",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "data/qrels.tsv",
+    "historical_sha256": "513e85157843888076332b50b70d265942f5853224ee56d23ba1466ebb402a59",
+    "updated_sha256": "537b20a82f8b5e63b73c421b7737bf6049e8123947bb0b83e8464dca96dd5d6d",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "data/qrels_validation_evidence.tsv",
+    "historical_sha256": "a1286c5aaecedb5254fb2598d674ee2cb0633e287243c3c0a8266c6db5e16a14",
+    "updated_sha256": "85e5401a227df961682d6c3a725317ed08e2f36a11801dd51775b8435e7da65a",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/comparison.tsv",
+    "historical_sha256": "8d26af443d33197b43532554f5b3479430cff44dbed81823517783973bacbbfa",
+    "updated_sha256": "ef6ced05e28baefb3bcb3dc6d7163b715606a4a7c3cbfee3efac09d946bfadc7",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/body_1_binary.tsv",
+    "historical_sha256": "a2b2745f2bdc66205a7a17af7c320ebb290e5126a1009dc83611b42cb9af150c",
+    "updated_sha256": "645aea061584213d22d826b810e91e6d65c2ae9b3dbeaf2ad0cdd5ec48bb67d6",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/body_1_frequency.tsv",
+    "historical_sha256": "e2c7205dcd879b409bb830e2d653eaaddb85897e32b8ade6c0aa0ec9ac692637",
+    "updated_sha256": "edb16c4c3969f013bd02c7ae7698c4ee2a77a81ab1faa032e782c43041c89edb",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/body_1_tfidf.tsv",
+    "historical_sha256": "b3d47450da875949d54cd84e97768718d9e9e39c2da5d22355db6b8d99b72ea4",
+    "updated_sha256": "55839102fdc6fc885a057fce8d5420356c0b47493ad86bf810484e48bb833456",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/body_2_binary.tsv",
+    "historical_sha256": "8b36c76cf33f05729c7f84184602e927d55c684dfb285476a2f76b66cf10739a",
+    "updated_sha256": "bfa23302be717a635ce94e5990735f823b93e166ad3953afd917b55620df377f",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/body_2_frequency.tsv",
+    "historical_sha256": "ef6c5718d72c64265f3103bd8a55a9e4b035bc63637250202a870d7dedf4f157",
+    "updated_sha256": "48460e3d6d18ea866b03276849e87c1b1cb4209ddfff4ce2a4e41e0ee19e3c11",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/body_2_tfidf.tsv",
+    "historical_sha256": "e6b16dfc9e904b23c3eda084f6ad5b8d5b98aee9bc7673e093fe96a2dff35897",
+    "updated_sha256": "9643db2b83c25138d592f7d14d379341ced08ec6f1b6d0c96a13640eb420634e",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/title_1_binary.tsv",
+    "historical_sha256": "a7c0aa678b385ce16dce8988bb455a42c5323fe32b2a02d7c0dcd69151b2552a",
+    "updated_sha256": "c13e80b5ceac8c11b17a460a75e564b31c85f0fcd5ab303152f3d6b30f4517dc",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/title_1_frequency.tsv",
+    "historical_sha256": "e010538125c6bb8294dcdf6bcab382dedadac348ee35dccd36b16e161d2e0d8f",
+    "updated_sha256": "bb3ca8b9a858ab2a0d263af98c0e445f3a5dd2557d95e31f869f232707b920b8",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/title_1_tfidf.tsv",
+    "historical_sha256": "21688bb4f96b53635afa2d2c9b3e95e83523c130e0a01f3ad3397eb124a5e330",
+    "updated_sha256": "b0f66dedceb9edfa8db4682721cd5b8a2b3511316e55118aa97c001cf7e4d4cc",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/title_2_binary.tsv",
+    "historical_sha256": "db7afbcad6d829197493397ae600f9e01552ead516247532f5b33abbe28048d3",
+    "updated_sha256": "30bdc9b40721e18365561b188ccaf05cf20a1b66b649bf2d642ae221b8aa8b64",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/title_2_frequency.tsv",
+    "historical_sha256": "205586730410c438ac17640124d2b79ce57cb7c9eceecc1a43062b13e1314db3",
+    "updated_sha256": "cf686a2a876c539f9c31111aac6794ea187c42cc81674c3c10e6dd593ac0a58c",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/evaluation_by_configuration/title_2_tfidf.tsv",
+    "historical_sha256": "5a17cefd82d879a84a58436db9e0d44baceb3fdb13875f601cf09a8a2f35679b",
+    "updated_sha256": "b0ed0392acc3237953af1132766e1d9acf515a5255325200f1e36a3cf47ea3e9",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/figures/05_precision_recall_by_configuration.svg",
+    "historical_sha256": "626f7e257f38bf04b7d2861053621b2e18d5a30982ff0e76fb447caa2f4c3bb9",
+    "updated_sha256": "f42d5850eb59c7b984fde8167d4953f7f4dc1df81d78014a4ff7996233ba27bb",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/metrics.tsv",
+    "historical_sha256": "a39e229e1ec9236c15e1856d46b5bd90098617e97822ba58ae2b32f4e27bec7f",
+    "updated_sha256": "b2463c483eb99ee5207ca5b201722b53d791d007336ffe606be084ba529e71a4",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/metrics_by_query_configuration.tsv",
+    "historical_sha256": "fd4e0dd66661acd784710340d85e250fcfea5c6af97590cd55fa90b25b19a83e",
+    "updated_sha256": "68075f02a7e901f67cfcc8ff31e6e520ef8e2080bf2e972838d5d73dc6caeda4",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  },
+  {
+    "file": "results/report_data.json",
+    "historical_sha256": "aeff4db96697a0d34831e6bb25b977b960dc9cd9c9ef4df0bd6dae09b96f7549",
+    "updated_sha256": "9a591c6fa7d04323b2e6b722eb60bfac7caebea9ae674c935f2e7b10aeac0285",
+    "reason": "Ampliación autorizada de juicios y recálculo de recuperación"
+  }
+]

@@ -207,7 +207,8 @@ def interactive_menu():
               '\n3. Ver resumen comparativo (Etapa I)'
               '\n4. Ver Clasificación Supervisada (Etapa II)'
               '\n5. Ver Clustering No Supervisado (Etapa II)'
-              '\n6. Salir')
+              '\n6. Salir'
+              '\n7. Etapa III')
         try:
             option = input('Opción: ').strip()
         except EOFError:
@@ -235,6 +236,10 @@ def interactive_menu():
             inspect_unsupervised()
         elif option == '6':
             return
+        elif option == '7':
+            from stage3.inference import menu
+
+            menu()
         else:
             print('Opción inválida.')
 
@@ -246,7 +251,16 @@ def main():
                          help='Adquiere el corpus inicial o valida el corpus fijo existente')
     actions.add_argument('--prepare', action='store_true',
                          help='Normaliza el corpus fijo y genera las 12 representaciones VSM')
-    actions.add_argument('--query', help='Ejecuta una consulta directamente')
+    parser.add_argument('--query', help='Ejecuta una consulta directamente')
+    actions.add_argument('--semantic', action='store_true', help='Consulta E5 sobre el índice persistido')
+    actions.add_argument('--lexical', action='store_true', help='Consulta el baseline body_1_tfidf')
+    actions.add_argument('--retrieval-comparison', action='store_true', help='Compara recuperación de Etapas I y III')
+    actions.add_argument('--transformer', action='store_true', help='Clasifica con DistilBERT')
+    actions.add_argument('--transformer-results', action='store_true', help='Muestra métricas y comparación de Etapa III')
+    parser.add_argument('--query-id', help='Muestra métricas y rankings de una consulta del benchmark')
+    classifier_inputs = parser.add_mutually_exclusive_group()
+    classifier_inputs.add_argument('--text', help='Texto libre para DistilBERT')
+    classifier_inputs.add_argument('--document-id', help='ID de noticia para DistilBERT')
     parser.add_argument('--field', choices=['title', 'body'], default=None)
     parser.add_argument('--ngram', type=int, choices=[1, 2], default=None)
     parser.add_argument('--representation', choices=['frequency', 'binary', 'tfidf'], default=None)
@@ -259,7 +273,31 @@ def main():
     actions.add_argument('--unsupervised', action='store_true',
                          help='Muestra el resumen y métricas del clustering no supervisado (Etapa II)')
     args = parser.parse_args()
+    if args.query is not None and any((args.collect, args.prepare, args.benchmark, args.supervised,
+                                      args.unsupervised, args.retrieval_comparison, args.transformer,
+                                      args.transformer_results)):
+        parser.error('--query requiere una acción de recuperación.')
+    if args.query_id is not None and not args.retrieval_comparison:
+        parser.error('--query-id requiere --retrieval-comparison.')
+    if (args.text is not None or args.document_id is not None) and not args.transformer:
+        parser.error('--text y --document-id requieren --transformer.')
+    if (args.semantic or args.lexical) and args.query is None:
+        parser.error('--semantic y --lexical requieren --query.')
+    if args.transformer and args.text is None and args.document_id is None:
+        parser.error('--transformer requiere --text o --document-id.')
     try:
+        if any((args.semantic, args.lexical, args.retrieval_comparison, args.transformer, args.transformer_results)):
+            from stage3 import inference
+
+            if args.semantic or args.lexical:
+                inference.print_hits(inference.retrieval(args.query, semantic=args.semantic))
+            elif args.retrieval_comparison:
+                inference.retrieval_comparison(args.query_id)
+            elif args.transformer:
+                inference.print_classification(text=args.text, document_id=args.document_id)
+            else:
+                inference.transformer_results()
+            return 0
         if args.collect:
             collect_corpus()
             return 0
@@ -290,6 +328,9 @@ def main():
             search_loop(args.query, args.field, args.ngram, args.representation)
         else:
             interactive_menu()
+    except ModuleNotFoundError as exc:
+        print(f'Falta la dependencia {exc.name}. Consulta la instalación en README.md.')
+        return 1
     except (OSError, ValueError, RuntimeError) as exc:
         print(f'Problema: {exc}')
         return 1

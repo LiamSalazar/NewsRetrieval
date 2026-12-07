@@ -1,0 +1,59 @@
+{
+  "checkpoint": "distilbert/distilbert-base-uncased",
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "label2id": {
+    "deportes": 0,
+    "finanzas": 1,
+    "tecnologia": 2
+  },
+  "seed": 0,
+  "epochs": 3,
+  "max_length": 512,
+  "padding": "dynamic",
+  "truncation": "right, with special tokens, title first",
+  "effective_batch_size": 16,
+  "physical_batch_size": 16,
+  "gradient_accumulation_steps": 1,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "optimizer": "AdamW, betas=(0.9,0.999), eps=1e-8, no decay for bias/LayerNorm",
+  "schedule": "linear warmup floor(0.1 * total updates), then linear decay",
+  "max_grad_norm": 1.0,
+  "sampling": "seeded shuffle, sort by length within pools of 128, shuffle batches",
+  "device": "cpu",
+  "precision": "float32",
+  "torch_threads": 4,
+  "versions": {
+    "torch": "2.7.1+cpu",
+    "transformers": "4.53.3",
+    "tokenizers": "0.21.4",
+    "sentence-transformers": null,
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "accelerate": null,
+    "safetensors": "0.5.3",
+    "huggingface-hub": "0.33.5",
+    "scipy": "1.18.1",
+    "spacy": "3.8.5"
+  },
+  "experiments": {
+    "FT01": 2e-05,
+    "FT02": 3e-05
+  },
+  "partition_sha256": "05379367fe6ad61d9412351b50c1a0ba8bb646eec7103a15380527bef7ab9843",
+  "corpus_sha256": "feb5de58a8d3508f145e395894d72fe21a1fc293aafdb8ee7fea84e78b3b30a4",
+  "partition_id_sha256": {
+    "train": "fa50ddbf9cb0f238ce6115607fa3cdf15dabd9c937f020cd7373bcc8f0df6c73",
+    "dev": "470b2e43c0a09cba944b0232b223edbba70bfcda40a71753ef0db246cd7b8736",
+    "test": "8dc9f0a37a5de75714893db73c89919524f7ec15316c9b093f100f2956893b92"
+  },
+  "split_sizes": {
+    "train": 1400,
+    "dev": 300,
+    "test": 300
+  },
+  "selection": "maximum dev_macro_f1 after epoch 3; ties use FT01",
+  "refit": "fresh pretrained initialization; 3 epochs on train + dev; no validation split",
+  "test": "only after completed final checkpoint and smoke inference on train"
+}

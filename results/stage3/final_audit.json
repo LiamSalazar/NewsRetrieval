@@ -1,0 +1,184 @@
+{
+  "protected_files": 57,
+  "official_pdf_sha256": "70e68a4c2cd38b2d23ab85a667fac82ada0bcc22f89b6565200f595fd249ac87",
+  "tests_passed": 42,
+  "legacy_tests": 30,
+  "stage3_tests": 12,
+  "row_counts": {
+    "embeddings_rankings.tsv": 150,
+    "retrieval_comparison.tsv": 30,
+    "fine_tuning_experiments.tsv": 2,
+    "classification_predictions.tsv": 300,
+    "classification_metrics.tsv": 2,
+    "embedding_document_ids.tsv": 2000,
+    "embedding_chunk_audit.tsv": 2000,
+    "retrieval_averages.tsv": 12,
+    "retrieval_case_analysis.tsv": 12,
+    "tokenization_audit.tsv": 2000,
+    "classification_comparison.tsv": 6,
+    "classification_document_comparison.tsv": 300,
+    "classification_per_class_metrics.tsv": 12,
+    "classification_confusion_matrices.tsv": 12,
+    "classification_error_analysis.tsv": 13
+  },
+  "timeline_mtime_ns": {
+    "fine_tuning_protocol.json": 1796621771919308426,
+    "selection.json": 1796626410611783777,
+    "transformer_best/training.json": 1796629166252693961,
+    "official_test_protocol.json": 1796629171146684799,
+    "classification_predictions.tsv": 1796629211946153917,
+    "official_test_receipt.json": 1796629211947021553
+  },
+  "checks": [
+    {
+      "check": "Corpus original intacto",
+      "evidence": "protected_final.sha256",
+      "verified": true
+    },
+    {
+      "check": "Consultas originales intactas",
+      "evidence": "protected_final.sha256",
+      "verified": true
+    },
+    {
+      "check": "Qrels originales intactos",
+      "evidence": "protected_final.sha256",
+      "verified": true
+    },
+    {
+      "check": "Particiones originales intactas",
+      "evidence": "protected_final.sha256",
+      "verified": true
+    },
+    {
+      "check": "Resultados originales Etapa I conservados",
+      "evidence": "protected_final.sha256",
+      "verified": true
+    },
+    {
+      "check": "Resultados originales Etapa II conservados",
+      "evidence": "protected_final.sha256",
+      "verified": true
+    },
+    {
+      "check": "Un modelo de embeddings",
+      "evidence": "embedding_metadata.json",
+      "verified": true
+    },
+    {
+      "check": "E5 sin ajuste de pesos",
+      "evidence": "test_index_reload_and_real_encoder_reproducibility",
+      "verified": true
+    },
+    {
+      "check": "Un vector por documento",
+      "evidence": "document_embeddings.npy",
+      "verified": true
+    },
+    {
+      "check": "Mismo campo que baseline",
+      "evidence": "baseline_audit.json, embedding_metadata.json",
+      "verified": true
+    },
+    {
+      "check": "150 resultados semánticos",
+      "evidence": "embeddings_rankings.tsv",
+      "verified": true
+    },
+    {
+      "check": "Comparación de las 15 consultas",
+      "evidence": "retrieval_comparison.tsv",
+      "verified": true
+    },
+    {
+      "check": "Comparación global y por dificultad",
+      "evidence": "retrieval_averages.tsv",
+      "verified": true
+    },
+    {
+      "check": "Definiciones de métricas",
+      "evidence": "test_official_ranking_aggregates_and_case_evidence, evaluation.calculate_metrics",
+      "verified": true
+    },
+    {
+      "check": "Casos de recuperación",
+      "evidence": "retrieval_case_analysis.tsv",
+      "verified": true
+    },
+    {
+      "check": "Un encoder supervisado",
+      "evidence": "fine_tuning_protocol.json",
+      "verified": true
+    },
+    {
+      "check": "Dos ajustes reales",
+      "evidence": "fine_tuning_experiments.tsv, FT01_training.tsv, FT02_training.tsv",
+      "verified": true
+    },
+    {
+      "check": "Selección solo por dev",
+      "evidence": "selection.json, test_full_training_and_frozen_selection",
+      "verified": true
+    },
+    {
+      "check": "Reajuste sobre 1,700 y 321 pasos",
+      "evidence": "final_training.json",
+      "verified": true
+    },
+    {
+      "check": "Test posterior al ajuste y la selección",
+      "evidence": "official_test_receipt.json, hashes y tiempos",
+      "verified": true
+    },
+    {
+      "check": "300 predicciones finales",
+      "evidence": "classification_predictions.tsv",
+      "verified": true
+    },
+    {
+      "check": "Métricas reproducibles",
+      "evidence": "test_test_metrics_confusion_and_errors_from_saved_predictions",
+      "verified": true
+    },
+    {
+      "check": "Matrices correctas",
+      "evidence": "classification_confusion_matrices.tsv",
+      "verified": true
+    },
+    {
+      "check": "Al menos cinco errores sustentados",
+      "evidence": "classification_error_analysis.tsv",
+      "verified": true
+    },
+    {
+      "check": "Comparación LogisticRegression",
+      "evidence": "classification_comparison.tsv, classification_document_comparison.tsv",
+      "verified": true
+    },
+    {
+      "check": "Interfaz integrada",
+      "evidence": "test_retrieval_cli_and_menu, test_transformer_cli_and_final_checkpoint",
+      "verified": true
+    },
+    {
+      "check": "Inferencia sobre entradas nuevas",
+      "evidence": "test_retrieval_cli_and_menu, test_transformer_cli_and_final_checkpoint",
+      "verified": true
+    },
+    {
+      "check": "Persistencia y recarga de modelos",
+      "evidence": "test_index_reload_and_real_encoder_reproducibility, test_resume_restores_optimizer_scheduler_and_rng",
+      "verified": true
+    },
+    {
+      "check": "Suite anterior y nueva",
+      "evidence": "final_tests.log",
+      "verified": true
+    },
+    {
+      "check": "Documentación reproducible",
+      "evidence": "README.md, STAGE_III_IMPLEMENTATION_REPORT.md",
+      "verified": true
+    }
+  ]
+}

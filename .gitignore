@@ -19,3 +19,10 @@ __pycache__/
 *.pyc
 .DS_Store
 results/pipeline_cache/
+
+# Local Stage III weights and resume state
+/results/stage3/checkpoints/
+/results/stage3/transformer_best/
+/results/stage3/.transformer_best.tmp/
+/results/stage3/official_test.lock
+/results/stage3/training.lock

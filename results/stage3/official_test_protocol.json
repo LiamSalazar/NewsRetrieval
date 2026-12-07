@@ -1,0 +1,6 @@
+{
+  "selection_sha256": "ecfcc73fd80cc7b94b5f918424ae7d63e38c67da820e59a3b414dec2e26d324f",
+  "final_training_sha256": "6da37b82e385bcd4da0fc671abe3b36e2a64aed66208214a93a45b03f1bc1d92",
+  "partition_sha256": "05379367fe6ad61d9412351b50c1a0ba8bb646eec7103a15380527bef7ab9843",
+  "test_documents": 300
+}

@@ -1,0 +1,50 @@
+{
+  "train": {
+    "documents": 1400,
+    "mean": 416.5707142857143,
+    "median": 322.5,
+    "max": 6245,
+    "truncated_documents": 311,
+    "truncation_percent": 22.214285714285715,
+    "discarded_tokens": 130091,
+    "distribution": {
+      "0-128": 171,
+      "129-256": 322,
+      "257-384": 377,
+      "385-512": 219,
+      "513+": 311
+    }
+  },
+  "dev": {
+    "documents": 300,
+    "mean": 418.46,
+    "median": 325.5,
+    "max": 7013,
+    "truncated_documents": 71,
+    "truncation_percent": 23.666666666666668,
+    "discarded_tokens": 27236,
+    "distribution": {
+      "0-128": 31,
+      "129-256": 72,
+      "257-384": 79,
+      "385-512": 47,
+      "513+": 71
+    }
+  },
+  "test": {
+    "documents": 300,
+    "mean": 421.91333333333336,
+    "median": 314.5,
+    "max": 4282,
+    "truncated_documents": 73,
+    "truncation_percent": 24.333333333333332,
+    "discarded_tokens": 27325,
+    "distribution": {
+      "0-128": 31,
+      "129-256": 68,
+      "257-384": 80,
+      "385-512": 48,
+      "513+": 73
+    }
+  }
+}

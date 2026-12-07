@@ -1,0 +1,40 @@
+need_id	document_id	relevance	justification	provenance	review_status
+trade	N407ce56672cfa057a9f3	0	Trata consolidación y uso de datos personales por agencias federales y litigios de privacidad; no aborda un instrumento comercial internacional.	agente_analitico	primera_revision
+trade	Nc346b62da7e27b9503d5	1	El foro China-África anuncia la reducción de aranceles a productos africanos, medida comercial concreta secundaria en un programa más amplio de préstamos y cooperación.	agente_analitico	primera_revision
+trade	Ndbde9cd3372e419834e5	0	La huelga y las condiciones laborales en una zona franca turca no versan sobre negociaciones ni aplicación de acuerdos comerciales entre gobiernos.	agente_analitico	primera_revision
+trade	Nf7ee9e9d196704e8a15f	0	La condición de financiación federal para California afecta a neutralidad de red y tarifas de internet, no a reglas de comercio entre países.	agente_analitico	primera_revision
+energy	N0c3785f764fa0ef3d7fc	0	Describe emprendimientos tecnológicos y domótica, sin una subida de energía o combustibles ni sus consecuencias económicas.	agente_analitico	primera_revision
+energy	N277ff50d4a34ee5af7dc	0	Examina riesgos de perforación petrolera y daños por derrames, sin encarecimiento energético ni consecuencias de precios para usuarios.	agente_analitico	primera_revision
+football	N0c3785f764fa0ef3d7fc	0	Presenta startups y el apoyo de Yossi Vardi a emprendedores, sin acontecimiento futbolístico con controversia pública.	agente_analitico	primera_revision
+cricket	N277ff50d4a34ee5af7dc	0	Aborda seguridad petrolera y contaminación por derrames; no trata cricket ni sus instituciones.	agente_analitico	primera_revision
+football	N407ce56672cfa057a9f3	0	Trata bases de datos y vigilancia gubernamental, sin un acontecimiento de fútbol relacionado con controversia pública.	agente_analitico	primera_revision
+energy	N407ce56672cfa057a9f3	0	Trata acceso federal a datos personales y litigios de privacidad, no aumentos de tarifas o combustibles.	agente_analitico	primera_revision
+cricket	N04124f9786f492df8100	0	Es una crónica deportiva ordinaria; la decisión arbitral puntual no desarrolla una controversia disciplinaria o institucional.	agente_analitico	primera_revision
+cricket	N085a3e5613a25770afc8	0	La cancelación por amenazas terroristas afecta al rally Dakar, no a una competición de cricket.	agente_analitico	primera_revision
+cricket	N2bdc634deb3386bac28e	0	La crónica trata de goalball paralímpico y no de cricket.	agente_analitico	primera_revision
+football	N2bdc634deb3386bac28e	0	La noticia describe un partido de goalball paralímpico, no un evento de fútbol asociación con controversia social o política.	agente_analitico	primera_revision
+cricket	N356061e9114a323ea3b2	0	La decisión sobre tecnología de línea de gol pertenece a la gobernanza del fútbol asociación, no del cricket.	agente_analitico	primera_revision
+cricket	N46d3375adfb354337104	0	La disputa por apoyo institucional afecta al fútbol australiano en Europa, no al cricket.	agente_analitico	primera_revision
+cricket	N549af3c7ece13e828c4d	0	Trata la notificación roja de Interpol y las acusaciones contra Assange, sin relación con cricket.	agente_analitico	primera_revision
+cricket	N5f5842b41109a7864c46	0	Describe la crisis económica y política egipcia y disturbios en fútbol; no aborda cricket.	agente_analitico	primera_revision
+cricket	Nb0d897d585ab0c9d6b67	0	Analiza delincuencia informática adolescente, sin vínculo con cricket.	agente_analitico	primera_revision
+cricket	Nc0d2f746f1bfbcb87b8c	0	Presenta protestas científicas contra políticas del gobierno canadiense, sin relación con cricket.	agente_analitico	primera_revision
+cricket	Nd2d7229709866fa71628	0	Las acusaciones de maltrato corresponden a la federación de gimnasia de Azerbaiyán, no a cricket.	agente_analitico	primera_revision
+football	Nd2d7229709866fa71628	0	Las acusaciones de abuso conciernen a gimnasia, no a un evento de fútbol asociación.	agente_analitico	primera_revision
+football	N3d65d483369431c3ab26	0	La polémica étnica y parlamentaria se refiere a un jugador de hockey, no a fútbol asociación.	agente_analitico	primera_revision
+football	N7835793017091df1109c	0	Describe litigios de competencia sobre tiendas de aplicaciones Android, sin acontecimiento futbolístico.	agente_analitico	primera_revision
+football	Nd5cc544cd6b85a9bce5f	0	La noticia explica el proyecto europeo de vigilancia INDECT y sus riesgos; no aborda fútbol.	agente_analitico	primera_revision
+cricket	Nd5cc544cd6b85a9bce5f	0	El proyecto INDECT trata de vigilancia policial y privacidad, no de cricket.	agente_analitico	primera_revision
+surveillance	N81f5047420b0618bd498	0	Propone normas de ciberseguridad y supervisión de incidentes en laboratorios de IA; no documenta vigilancia de personas ejercida por autoridades.	agente_analitico	primera_revision
+trade	N88f459631acf9ee109ed	0	La sentencia versa sobre una ley estatal que restringe videojuegos para menores; las asociaciones comerciales citadas no son tratados internacionales.	agente_analitico	primera_revision
+trade	Nba76ef8b7afb34885bd5	0	Analiza soberanía digital, infraestructura y control de datos; no desarrolla un tratado o medida comercial internacional concreta.	agente_analitico	primera_revision
+energy	Nba76ef8b7afb34885bd5	0	El análisis de soberanía digital no trata aumentos de tarifas energéticas ni efectos de combustibles caros.	agente_analitico	primera_revision
+football	N77e74354cb4ae332c665	0	El foro económico de Davos y sus protestas no describen un acontecimiento de fútbol asociación.	agente_analitico	primera_revision
+cricket	N77e74354cb4ae332c665	0	El foro económico de Davos, Occupy y las negociaciones económicas no tratan cricket.	agente_analitico	primera_revision
+football	N04c5bfe11d4b19772fb8	0	Las demandas por discriminación religiosa involucran formación laboral; la expresión «political football» es una metáfora, no un evento futbolístico.	agente_analitico	primera_revision
+cricket	N04c5bfe11d4b19772fb8	0	Las demandas por formación laboral y discriminación religiosa no tienen relación con cricket.	agente_analitico	primera_revision
+football	Na9152e1e5d1ca7faa357	0	Trata el conflicto entre Scientology y Anonymous por ataques web y libertad de expresión, sin fútbol.	agente_analitico	primera_revision
+football	Nf3989ceb32a87507e038	0	Describe una promoción de desayunos anunciada durante el Super Bowl de fútbol americano, no fútbol asociación ni controversia futbolística.	agente_analitico	primera_revision
+football	N9144eaec6a7a826754a2	0	La entrevista trata Wikipedia, Wikinews y periodismo colaborativo, sin relación con fútbol.	agente_analitico	primera_revision
+football	N96e255b0f82c443609f0	0	Analiza consultas policiales abusivas en bases de lectores de matrículas y privacidad; no aborda fútbol.	agente_analitico	primera_revision
+cricket	Nffce84fa4d5b6ae539ec	0	La entrevista versa sobre Scientology, Anonymous y protestas por libertad de expresión; no aborda cricket.	agente_analitico	primera_revision
